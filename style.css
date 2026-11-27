@@ -1,0 +1,261 @@
+:root{--black:#11100f;--cream:#f1ede5;--paper:#e7e0d4;--burgundy:#5b1d27;--ink:#191715;--muted:#746c63;--line:rgba(25,23,21,.18)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Montserrat,Arial,sans-serif;font-size:15px;line-height:1.7}.site-header{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:28px 5vw;color:#fff}.brand{color:#fff;text-decoration:none;font:600 20px/1 Montserrat,Arial;letter-spacing:.08em}.brand span{display:block;font:400 9px/1.5 Montserrat,Arial;letter-spacing:.24em;margin-top:8px;opacity:.7}.site-header nav{display:flex;gap:28px}.site-header nav a{color:#fff;text-decoration:none;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.hero{min-height:100vh;color:#f8f5ef;display:flex;align-items:center;padding:140px 7vw 90px;position:relative;overflow:hidden;background:var(--black)}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,8,.82) 0%,rgba(10,9,8,.56) 45%,rgba(10,9,8,.25) 100%);z-index:1}.hero:after{content:"";position:absolute;width:55vw;height:55vw;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:-22vw;top:10vh;z-index:1}.hero-photo{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;padding:30px 7vw;color:rgba(255,255,255,.32);font-size:10px;letter-spacing:.2em;background-image:linear-gradient(90deg,rgba(10,9,8,.18),rgba(10,9,8,.04)),url("images/irene-serrano-portada-integrada.png");background-size:cover;background-position:center 35%;z-index:0}.hero-copy{position:relative;z-index:2;max-width:850px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;opacity:.7;margin:0 0 22px}.eyebrow.dark{color:var(--muted);opacity:1}.hero h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}.hero h1{font-size:clamp(58px,7vw,112px);line-height:.88;letter-spacing:-.035em;margin:0 0 30px}.hero h1 em,h2 em{font-style:italic;color:#b98a8e}.intro{max-width:560px;color:#d0c9c0;font-size:16px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}.btn{display:inline-block;padding:15px 23px;text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:10px}.btn.light{background:#f3eee5;color:#151311}.btn.outline{border:1px solid rgba(255,255,255,.5);color:#fff;background:rgba(0,0,0,.12)}.portrait-placeholder{display:none}.section{padding:120px 8vw}.cream{background:var(--cream)}.pale{background:var(--paper)}h2{font-size:clamp(54px,7vw,100px);line-height:.88;letter-spacing:-.04em;margin:0 0 24px}.lead{max-width:570px;color:var(--muted)}.section-heading{max-width:700px;margin-bottom:85px}.feature-project{display:grid;grid-template-columns:1.25fr .75fr;min-height:600px;align-items:center;gap:8vw}.feature-image{height:600px;background:#d7d0c4;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:#857c72;font-size:10px;letter-spacing:.2em;line-height:1.6}.feature-copy{max-width:440px}.tag{font-size:9px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin:0 0 16px}.feature-copy h3{font-size:clamp(55px,6vw,90px);line-height:.82;margin:0 0 30px}.feature-copy p:not(.tag){color:#625b54}.text-link{color:var(--burgundy);text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:10px;display:inline-block;margin-top:20px}.project-row{display:grid;grid-template-columns:1fr 1fr;gap:8vw;margin-top:130px}.small-project{max-width:520px}.small-project.offset{margin-top:120px}.small-image{height:380px;background:#d7d0c4;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:#857c72;font-size:10px;letter-spacing:.2em;line-height:1.6;margin-bottom:28px}.interpretation-image{background-image:url("images/interpretacion-versatil.jpg")}.projects-image{background-image:url("images/otros-proyectos.jpg")}.small-project h3{font-size:45px;line-height:.95;margin:0 0 12px}.small-project p:not(.tag){color:var(--muted)}.dark{background:var(--black);color:#f4f0e9}.voice-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:start}.voice-intro .lead{color:#aaa39b}.demos{border-top:1px solid rgba(255,255,255,.2);margin-top:10px}.demo{display:grid;grid-template-columns:45px minmax(180px,1fr) minmax(170px,230px);align-items:center;gap:18px;padding:23px 0;border-bottom:1px solid rgba(255,255,255,.2)}.demo>span{font-size:10px;color:#8e8780}.demo strong{display:block;font:500 27px/1 "Cormorant Garamond",Georgia,serif}.demo small{display:block;color:#8e8780;font-size:10px;letter-spacing:.08em;margin-top:5px}.demo audio{width:100%;height:34px;filter:grayscale(1) contrast(.85);opacity:.9}.demo audio::-webkit-media-controls-panel{background:#e8e1d8}.about{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}.about-photo{height:680px;background:#d7d0c4;border:1px solid var(--line);display:flex;align-items:flex-end;padding:25px;color:#857c72;font-size:10px;letter-spacing:.2em}.about p:not(.eyebrow){max-width:520px;color:#5d564e}.experience{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:80px;border-top:1px solid var(--line)}.experience>div{padding:30px 30px 30px 0;border-bottom:1px solid var(--line)}.experience>div+div{padding-left:30px;border-left:1px solid var(--line)}.experience b{font-size:10px;letter-spacing:.2em}.experience p{color:var(--muted)}.contact{background:var(--burgundy);color:#f5eee6;padding:150px 8vw;text-align:center}.contact .eyebrow{opacity:.65}.contact h2{font-size:clamp(70px,10vw,150px);margin-bottom:30px}.contact-lead{max-width:560px;margin:0 auto 25px;color:#d5c1c0}.mail{color:#fff;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:35px;border-bottom:1px solid rgba(255,255,255,.35)}.contact>p:last-child{font-size:10px;letter-spacing:.15em;opacity:.65;margin-top:45px}footer{background:var(--black);color:#77716a;text-align:center;padding:25px;font-size:9px;letter-spacing:.2em}@media(max-width:850px){.site-header{padding:20px 6vw}.site-header nav{display:none}.hero{padding:145px 7vw 70px}.hero-copy{max-width:760px}.section{padding:85px 7vw}.feature-project,.voice-section,.about{grid-template-columns:1fr;gap:45px}.demo{grid-template-columns:35px 1fr}.demo audio{grid-column:2;width:100%}.feature-image{height:470px}.project-row{grid-template-columns:1fr;gap:70px;margin-top:80px}.small-project.offset{margin-top:0}.small-image{height:330px}.experience{grid-template-columns:1fr}.experience>div+div{padding-left:0;border-left:0}.contact{padding:100px 7vw}.mail{font-size:24px}}@media(max-width:520px){.brand{font-size:17px}.hero h1{font-size:56px}.portrait-placeholder{height:350px}.feature-image{height:360px}.feature-copy h3{font-size:60px}.small-image{height:270px}.about-photo{height:430px}.contact h2{font-size:72px}}
+
+/* Reproductores de vídeo de doblaje: compactos por defecto y ampliables */
+.video-demo{grid-template-columns:45px minmax(180px,1fr) minmax(170px,230px)}
+.video-player{width:100%;max-width:230px;justify-self:end;min-width:0}
+.video-player video{display:block;width:100%;height:auto;max-height:145px;object-fit:contain;background:#080808;border:1px solid rgba(255,255,255,.16)}
+.video-expand{display:block;margin:8px 0 0 auto;padding:4px 0;border:0;background:transparent;color:#c9b7b1;font:inherit;font-size:10px;letter-spacing:.08em;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.video-demo.is-expanded{grid-template-columns:45px minmax(180px,1fr)}
+.video-demo.is-expanded .video-player{grid-column:1/-1;grid-row:2;justify-self:end;width:min(100%,760px);max-width:760px}
+.video-demo.is-expanded .video-player video{max-height:none;max-height:70vh}
+@media(max-width:850px){.video-demo{grid-template-columns:35px 1fr}.video-player{grid-column:2;justify-self:start;max-width:260px}.video-demo.is-expanded .video-player{grid-column:2;width:100%;max-width:760px}.video-player video{max-height:160px}}
+
+/* Ajustes de encuadre y proporciones de las fotografías */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 7vw 80px}
+.hero:before{background:linear-gradient(90deg,rgba(10,9,8,.98) 0%,rgba(10,9,8,.94) 38%,rgba(10,9,8,.62) 57%,rgba(10,9,8,.08) 100%)}
+.hero-photo{inset:10% 7vw 8% auto;width:34%;height:82%;padding:0;background-image:url("images/irene-serrano-portada-integrada.png");background-size:cover;background-position:center 27%;background-repeat:no-repeat;}
+.hero-copy{max-width:57%;}
+.hero h1{font-size:clamp(52px,6.1vw,88px);}
+.feature-image{height:470px;min-height:0;background-image:url("images/hasta-aqui-puedo-leer.png");background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#ded8ce;}
+.small-image{height:310px;background-size:cover;background-position:center;background-repeat:no-repeat;}
+.interpretation-image{background-image:url("images/interpretacion-versatil.jpg");}
+.projects-image{background-image:url("images/otros-proyectos.jpg");}
+.about-photo{height:500px;max-width:430px;margin:0 auto;background-image:url("images/sobre-mi.png");background-size:cover;background-position:center 25%;background-repeat:no-repeat;}
+@media(max-width:850px){
+ .hero{min-height:900px;align-items:flex-end;padding:500px 7vw 70px}
+ .hero:before{background:linear-gradient(180deg,rgba(10,9,8,.05) 0%,rgba(10,9,8,.25) 35%,rgba(10,9,8,.94) 58%,rgba(10,9,8,.99) 100%)}
+ .hero-photo{inset:105px 7vw auto auto;width:48%;height:390px;background-position:center 25%;}
+ .hero-copy{max-width:100%;}
+ .hero h1{font-size:clamp(48px,9vw,70px);}
+ .feature-image{height:420px;}
+ .small-image{height:300px;}
+ .about-photo{height:440px;max-width:360px;}
+}
+@media(max-width:520px){
+ .hero{min-height:850px;padding-top:430px;}
+ .hero-photo{top:105px;width:55%;height:340px;}
+ .feature-image{height:350px;}
+ .small-image{height:250px;}
+ .about-photo{height:390px;}
+}
+
+
+/* Navegación móvil y ajustes responsive */
+.mobile-nav{display:none;position:relative;color:#fff;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.mobile-nav summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid rgba(255,255,255,.55)}
+.mobile-nav summary::-webkit-details-marker{display:none}
+.mobile-nav summary span{margin-left:8px;font-size:14px}
+.mobile-nav nav{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;display:flex;flex-direction:column;gap:0;padding:8px 0;background:#171514;border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.mobile-nav nav a{padding:12px 16px;color:#fff;text-decoration:none;font-size:10px;letter-spacing:.12em}
+.mobile-nav nav a:hover,.mobile-nav nav a:focus{background:rgba(255,255,255,.1)}
+@media(max-width:850px){
+  .site-header{align-items:flex-start}
+  .site-header .desktop-nav{display:none}
+  .mobile-nav{display:block}
+  .hero{min-height:850px}
+  .hero-photo{background-position:center 24%}
+  .demo{min-width:0}
+  .demo>div{min-width:0}
+  .demo strong{font-size:25px}
+  .video-player,.video-player video{max-width:100%;width:100%}
+  .contact-emails{overflow-wrap:anywhere}
+  .mail{font-size:clamp(20px,5vw,28px)}
+}
+@media(max-width:520px){
+  .site-header{padding:16px 5vw}
+  .brand{font-size:15px}
+  .brand span{font-size:8px}
+  .mobile-nav summary{padding:9px 10px}
+  .hero{min-height:820px;padding-left:6vw;padding-right:6vw}
+  .hero-photo{width:58%;height:320px;right:6vw}
+  .hero-copy{max-width:100%}
+  .hero h1{font-size:clamp(43px,11vw,56px)}
+  .intro{font-size:14px}
+  .buttons{gap:8px}
+  .btn{padding:13px 14px;font-size:9px}
+  .section{padding:72px 6vw}
+  .feature-project{gap:28px}
+  .feature-image{height:300px}
+  .small-image{height:240px}
+  .about-photo{height:350px}
+  .voice-section{gap:30px}
+  .demo{grid-template-columns:28px minmax(0,1fr);gap:12px;padding:19px 0}
+  .demo audio{grid-column:2;width:100%;min-width:0}
+  .video-player{grid-column:2;max-width:100%}
+  .video-demo.is-expanded .video-player{grid-column:2;width:100%}
+  .experience>div{padding:22px 0}
+  .contact{padding:82px 6vw}
+  .contact h2{font-size:64px}
+  .contact-emails p{margin:26px 0}
+  .mail{font-size:clamp(18px,5vw,24px)}
+}
+
+
+/* Contacto: separar visualmente el descriptor de cada dirección */
+.contact-emails p span{
+  display:block;
+  margin-bottom:10px;
+}
+.contact-emails p .mail{
+  display:inline-block;
+}
+
+/* Instagram */
+.social-links{
+  margin-top:34px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+}
+.social-links a{
+  color:#fff;
+  text-decoration:none;
+  border-bottom:1px solid rgba(255,255,255,.55);
+  padding-bottom:4px;
+  letter-spacing:.08em;
+}
+.social-links a:hover,
+.social-links a:focus{
+  border-bottom-color:#fff;
+}
+
+
+/* Portada: fotografía integrada a sangre, sin marco ni bordes */
+.hero-photo{
+  inset:0;
+  width:auto;
+  height:auto;
+  right:0;
+  top:0;
+  border:0 !important;
+  outline:0;
+  border-radius:0;
+  box-shadow:none;
+  background-size:cover;
+}
+@media(max-width:520px){
+  .hero-photo{
+    inset:0;
+    width:auto;
+    height:auto;
+    right:0;
+    top:0;
+    border:0 !important;
+    border-radius:0;
+    box-shadow:none;
+    background-size:cover;
+    background-position:center 24%;
+  }
+}
+
+
+/* Portada: retrato completo integrado a la derecha */
+.hero{
+  isolation:isolate;
+}
+.hero:before{
+  background:linear-gradient(90deg,
+    rgba(10,9,8,.94) 0%,
+    rgba(10,9,8,.82) 38%,
+    rgba(10,9,8,.28) 67%,
+    rgba(10,9,8,.08) 100%);
+}
+.hero-photo{
+  inset:8% 5vw 8% auto !important;
+  width:43% !important;
+  height:84% !important;
+  padding:0 !important;
+  transform:none;
+  background-image:url("images/irene-serrano-portada-integrada.png") !important;
+  background-size:contain !important;
+  background-position:center right !important;
+  background-repeat:no-repeat !important;
+  border:0 !important;
+  outline:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  z-index:0;
+}
+.hero-copy{
+  max-width:58%;
+}
+@media(max-width:850px){
+  .hero{
+    min-height:900px;
+    align-items:flex-end;
+    padding:480px 7vw 65px !important;
+  }
+  .hero:before{
+    background:linear-gradient(180deg,
+      rgba(10,9,8,.02) 0%,
+      rgba(10,9,8,.08) 34%,
+      rgba(10,9,8,.82) 56%,
+      rgba(10,9,8,.98) 100%);
+  }
+  .hero-photo{
+    inset:90px 7vw auto auto !important;
+    width:58% !important;
+    height:370px !important;
+    background-size:contain !important;
+    background-position:center top !important;
+  }
+  .hero-copy{max-width:100%}
+}
+@media(max-width:520px){
+  .hero{
+    min-height:850px;
+    padding:420px 6vw 55px !important;
+  }
+  .hero-photo{
+    inset:86px 5vw auto auto !important;
+    width:68% !important;
+    height:315px !important;
+    background-size:contain !important;
+    background-position:center top !important;
+  }
+}
+
+
+/* Mantener exactamente la posición y el tamaño del retrato,
+   eliminando los contornos decorativos que se cruzaban con la foto. */
+.hero:after{
+  display:none !important;
+  content:none !important;
+}
+.hero-photo{
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  border-radius:0 !important;
+  background-color:transparent !important;
+}
+
+
+/* Ajustes finales de fotografía y encuadre */
+.hero-photo {
+  background-image: url("images/irene-serrano-portada-integrada.png") !important;
+  background-size: contain !important;
+  background-position: center right !important;
+  background-repeat: no-repeat !important;
+  background-color: #11100f !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.feature-image {
+  background-image: url("images/hasta-aqui-puedo-leer.png") !important;
+  background-size: cover !important;
+  background-position: center 38% !important;
+  background-repeat: no-repeat !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.about-photo {
+  background-image: url("images/sobre-mi.png") !important;
+  background-size: cover !important;
+  background-position: center 25% !important;
+}

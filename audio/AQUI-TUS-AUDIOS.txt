@@ -1,0 +1,8 @@
+AUDIOS DE LA WEB
+El HTML busca exactamente:
+demo-general.mp3
+demo-publicidad.mp3
+demo-elearning.mp3
+demo-narracion.mp3
+
+No añadas una segunda extensión como .mp3.mp3. Si sustituyes un archivo, conserva el nombre exacto.

@@ -1,0 +1,30 @@
+CÓMO MODIFICAR LA WEB
+
+1. Textos y diseño
+- index.html contiene los textos, enlaces y reproductores.
+- style.css contiene los estilos visuales.
+- Mantén ambos archivos en la misma carpeta.
+
+2. Audios
+Los reproductores buscan estos nombres exactos dentro de la carpeta audio:
+- demo-general.mp3
+- demo-publicidad.mp3
+- demo-elearning.mp3
+- demo-narracion.mp3
+
+Los archivos ya incluidos en esta carpeta se han renombrado para que coincidan con las rutas del HTML.
+
+3. Vídeos de doblaje
+El reproductor 1 busca video/doblaje-01.mp4.
+El reproductor 2 busca video/doblaje-02.mp4. Ese segundo vídeo todavía no estaba incluido en el ZIP que recibí; cuando lo tengas, guárdalo con ese nombre exacto dentro de la carpeta video.
+
+4. Fotografías
+Añade tus imágenes dentro de images. Para que aparezcan en la página, habrá que sustituir los marcadores de fotografía en index.html por las rutas de tus imágenes.
+
+5. Publicación
+Al publicar la web, sube el contenido de esta carpeta (index.html, style.css, audio, video e images) a la raíz del sitio, no la carpeta contenedora exterior.
+
+5. Tamaño de los vídeos de doblaje
+- Los vídeos se muestran en pequeño para que no deformen la página.
+- Pulsa “Ampliar vídeo” para verlos más grandes y “Reducir vídeo” para volver al tamaño inicial.
+- Para el segundo vídeo, guarda el archivo como video/doblaje-02.mp4.
