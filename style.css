@@ -259,3 +259,22 @@
   background-size: cover !important;
   background-position: center 25% !important;
 }
+
+
+/* Ajuste final de portada: el retrato llega hasta el borde inferior del banner */
+@media (min-width: 851px) {
+  .hero-photo {
+    inset: 8% 5vw 0 auto !important;
+    width: 43% !important;
+    height: 92% !important;
+    background-image: url("images/irene-serrano-portada-integrada.png") !important;
+    background-size: contain !important;
+    background-position: right bottom !important;
+    background-repeat: no-repeat !important;
+    background-color: #11100f !important;
+    border: 0 !important;
+    outline: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+}
